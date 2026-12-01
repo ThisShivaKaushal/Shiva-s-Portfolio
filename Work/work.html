@@ -5,13 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
+    <link rel="stylesheet" href="work.css">
 </head>
 
 <body id="work-page">
     <div id="header"></div>
+    <section class="server">
+        <div class="serverheader">
+            <h3>Featured Works</h3>
+        </div>
 
-    <main id="text">I dont have projects rn, I'm building myself, say all the best to me in <a
-            href="/Contact/contact.html">Contact</a>.</main>
+        <div id="serverworks" class="bentogrid project-grid">
+            <p style="text-align: center; color: #888;">Loading Works....</p>
+        </div>
+    </section>
+
+
 
 
     <script>
@@ -29,6 +38,7 @@
             .catch(error => console.error('Error loading header:', error));
 
     </script>
+    <script type="module" src="work.js"></script>
 </body>
 
 </html>

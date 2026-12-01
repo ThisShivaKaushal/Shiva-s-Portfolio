@@ -272,7 +272,7 @@ body {
     }
 }
 
-/* Card Styling injected by JavaScript */
+
 .bentocard {
     background: rgba(255, 255, 255, 0.55);
     backdrop-filter: blur(12px);
@@ -319,21 +319,4 @@ body {
     justify-content: flex-end;
     border-top: 1px solid rgba(0, 0, 0, 0.05);
     color: #111;
-}
-
-/* Video Card Specifics */
-.videoscard iframe {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    border-radius: 24px 24px 0 0;
-}
-
-.video-info {
-    padding: 20px 24px;
-    background: rgba(255, 255, 255, 0.8);
-}
-
-.video-info h4 {
-    font-size: 1.05rem;
-    font-weight: 600;
 }
