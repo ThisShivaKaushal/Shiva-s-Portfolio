@@ -9,7 +9,7 @@ const firebaseConfig = {
     messagingSenderId: "293594105514",
     appId: "1:293594105514:web:e8cc410f49d7ef798872d3",
     measurementId: "G-98Q48KT7DG"
-}; 0
+};
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
@@ -46,3 +46,5 @@ async function loadfeaturedworks() {
         container.innerHTML = "<p>Failed to load projets.</p>";
     }
 }
+
+loadfeaturedworks();
